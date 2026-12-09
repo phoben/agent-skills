@@ -14,6 +14,7 @@
 | [`issue-triage`](./plugins/yg-toolkit/skills/issue-triage/SKILL.md) | 从编号或链接开始查证、核任务阶段、按授权同步标签并推荐真实 workflow |
 | [`enterprise-ui-design`](./plugins/yg-toolkit/skills/enterprise-ui-design/SKILL.md) | 继承现有企业系统规范，设计高密度页面与复杂交互，并通过原型和独立审查验证 |
 | [`edgeone-app-builder`](./plugins/yg-toolkit/skills/edgeone-app-builder/SKILL.md) | 新建或更新 EdgeOne 应用；沿用现有项目的技术栈与界面体系，并验证部署路径和交付成品 |
+| [`ruoyi-deploy`](./plugins/yg-toolkit/skills/ruoyi-deploy/SKILL.md) | 为奥芸 ERP、Clue 及同类 RuoYi 项目搭建、检查修复和执行分阶段部署 |
 | [`datapull`](./plugins/yg-toolkit/skills/datapull/SKILL.md) | 通过 DataPull CLI 安全导出 MySQL、PostgreSQL 或 SQL Server 的 DDL，处理环境、对象范围、证书异常与结果验收 |
 | [`version-release`](./plugins/yg-toolkit/skills/version-release/SKILL.md) | 检查工作区并完成提交、推送、发布、故障恢复和公开安装验证 |
 
@@ -74,6 +75,47 @@ codex plugin add yg-toolkit@yg
 ```
 
 安装或更新后，请新建一个 Codex 任务，以加载最新的 Skills。
+
+## 使用 npx 安装技能
+
+在目标项目目录中查看可安装的技能：
+
+```bash
+npx skills add phoben/agent-skills --list
+```
+
+例如，将企业界面设计技能安装到当前项目的 Codex 技能目录：
+
+```bash
+npx skills add phoben/agent-skills --skill enterprise-ui-design -a codex
+```
+
+安装到用户级时，在命令中加 `-g`。安装向导可选择其他支持的 Agent 和安装方式。仓库还包含项目自身使用的技能，列表中会一并显示；可用 `--skill` 指定需要的技能。
+
+Issue 管理和 Trellis 接入技能会相互引用。使用这组能力时，请一起安装：
+
+```bash
+npx skills add phoben/agent-skills --skill issue-init --skill issue-triage --skill trellis-setup -a codex
+```
+
+此方式安装技能文件。需要 Tokens 用量页和 Issue Hub 时，请按上面的 Codex 插件方式安装。
+
+### 更新已安装的技能
+
+通过 `npx skills add` 安装后，可以检查来源仓库是否有更新：
+
+```bash
+npx skills check
+```
+
+在目标项目目录更新项目级技能，或更新指定技能：
+
+```bash
+npx skills update -p
+npx skills update enterprise-ui-design -p
+```
+
+更新用户级技能时使用 `npx skills update -g`。更新技能后，新建 Codex 任务以加载最新内容。如果曾固定安装特定版本或提交，请先核对安装来源。
 
 ## 开发校验
 

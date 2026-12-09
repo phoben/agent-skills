@@ -1,0 +1,4 @@
+interface:
+  display_name: "RuoYi Deploy"
+  short_description: "搭建、检查修复及执行 RuoYi 同类项目的分阶段部署"
+  default_prompt: "使用 $ruoyi-deploy 检查当前项目的部署配置，并指出仍待验证的发布条件。"
