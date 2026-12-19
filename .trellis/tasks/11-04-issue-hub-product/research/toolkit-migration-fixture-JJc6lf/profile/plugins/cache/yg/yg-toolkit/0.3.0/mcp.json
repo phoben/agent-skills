@@ -1,1 +1,0 @@
-{"mcpServers":{"yg-token-usage":{"type":"stdio","command":"D:\\Program Files\\nodejs\\node.exe","args":["${PLUGIN_ROOT}/dist/probe.cjs"]}}}

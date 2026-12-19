@@ -20,3 +20,9 @@ __pycache__/
 
 # Local worktrees
 .worktrees/
+
+# Issue Hub 历史验收产物保留在 develop
+.trellis/tasks/11-04-issue-hub-product/artifacts/
+.trellis/tasks/11-04-issue-hub-product/research/protocol-030/
+.trellis/tasks/11-04-issue-hub-product/research/toolkit-protocol/
+.trellis/tasks/11-04-issue-hub-product/research/toolkit-migration-fixture-*/

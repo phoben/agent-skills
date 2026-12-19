@@ -1,3 +1,5 @@
+> 历史验收产物与临时快照保存在 [固定历史版本](https://github.com/phoben/agent-skills/tree/fe7ed4c9e4c0f568c18b2b6ede0023b46aca9094/.trellis/tasks/11-04-issue-hub-product)。
+
 # Issue Hub 0.3.4 本机验收
 
 2026-11-04，本机验收及交接准备完成，0.3.4已安装。A1–A6、A8–A13按各自的原生、真实API、浏览器及隔离测试证据通过；A7另一台Windows按用户明确要求暂缓。整体团队验收仍保留待办，不归档任务、不提交、推送或正式发布。
@@ -56,7 +58,7 @@ Ego抽查使用0.3.4正式app.html及真实MCP只读路由，独立本机数据�
 - 本机issue-hub@yg 0.3.4安装成功，8文件SHA256全部一致；安装后8工具、1global、正式UI可读。
 - 最新ZIP的CheckOnly及真实隔离CODEX_HOME安装成功，自有检查目录清理完成、当前用户配置未修改。见bundle-acceptance-034.json；不是第二台电脑。
 
-Windows包：[issue-hub-0.3.4-windows-1793802385238.zip](../artifacts/final/issue-hub-0.3.4-windows-1793802385238.zip)。SHA256：`83b5dbcaaf6ffbb8b9481538627b7e98fa39ded75954f3d1334c3f3bc4f93e95`。
+Windows包：[issue-hub-0.3.4-windows-1793802385238.zip](https://github.com/phoben/agent-skills/blob/fe7ed4c9e4c0f568c18b2b6ede0023b46aca9094/.trellis/tasks/11-04-issue-hub-product/artifacts/final/issue-hub-0.3.4-windows-1793802385238.zip)。SHA256：`83b5dbcaaf6ffbb8b9481538627b7e98fa39ded75954f3d1334c3f3bc4f93e95`。
 
 ## 后续边界
 

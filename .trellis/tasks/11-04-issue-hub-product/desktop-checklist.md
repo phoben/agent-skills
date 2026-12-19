@@ -1,3 +1,5 @@
+> 历史验收产物与临时快照保存在 [固定历史版本](https://github.com/phoben/agent-skills/tree/fe7ed4c9e4c0f568c18b2b6ede0023b46aca9094/.trellis/tasks/11-04-issue-hub-product)。
+
 # Issue Hub 0.3.4 验收状态
 
 本机已安装 `issue-hub@yg` 0.3.4，8文件哈希一致。本机验收已完成，详见research/local-acceptance-034.md。用户已确认下述聊天闭环及当前项目清单，后续不再要求重复；另一台Windows按用户明确要求暂缓，设备到位后使用windows-handoff.md。

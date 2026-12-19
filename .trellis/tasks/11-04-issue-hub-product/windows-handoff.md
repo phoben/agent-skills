@@ -1,3 +1,5 @@
+> 历史验收产物与临时快照保存在 [固定历史版本](https://github.com/phoben/agent-skills/tree/fe7ed4c9e4c0f568c18b2b6ede0023b46aca9094/.trellis/tasks/11-04-issue-hub-product)。
+
 # Issue Hub Windows 交接
 
 此处旧独立0.3.4包仅保留历史。当前应使用完整YG Toolkit 0.3.0：正式操作见仓库docs/issue-hub/windows-handoff.md；最新包为artifacts/toolkit-final/yg-toolkit-0.3.0-windows-1793809504131.zip，SHA256为03ad7b6bf8531291e3c0a22c5db2c506041634858ac958069cab917f3b273729。已验证159文件/10技能、单YG双MCP、原数据保留；不要再安装下面的旧独立包。

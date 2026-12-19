@@ -1,3 +1,5 @@
+> 历史验收产物与临时快照保存在 [固定历史版本](https://github.com/phoben/agent-skills/tree/fe7ed4c9e4c0f568c18b2b6ede0023b46aca9094/.trellis/tasks/11-04-issue-hub-product)。
+
 # 已发送聊天未关联：0.3.3
 
 2026-11-04，用户确认已发送消息，并完整保留首行任务引用，点击“检查关联”仍pending。本轮已修复两处实际接口差异，0.3.3已安装，用户这次既有聊天已取得完整唯一关联。没有重新创建、打开或发送聊天，没有写GitHub、提交或推送。

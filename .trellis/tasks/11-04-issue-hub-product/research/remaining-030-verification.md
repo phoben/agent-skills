@@ -1,3 +1,5 @@
+> 历史验收产物与临时快照保存在 [固定历史版本](https://github.com/phoben/agent-skills/tree/fe7ed4c9e4c0f568c18b2b6ede0023b46aca9094/.trellis/tasks/11-04-issue-hub-product)。
+
 # Issue Hub 0.3.0 验收记录
 
 2026-11-04，用户授权继续开发，并指定使用本项目仓库完成真实GitHub写入。0.3.0已构建并安装到本机，剩余功能实现及可独立执行的验证完成。整体任务仍为in_progress，等待原生桌面与第二台Windows证据；没有提交、推送或正式发布。
@@ -43,7 +45,7 @@
 | 实际浏览器绑定修改 | 有效绑定可重新选择并保存，没有打开聊天或写远端；当前Issue保持#5。见browser-workspace-corrected-030.json。 |
 | Windows可转交包 | 最终ZIP版本0.3.0，12文件；独立临时CODEX_HOME执行CheckOnly并实际安装issue-hub@issue-hub-review成功，清理完成，实际用户配置未改。见bundle-final-check-030.json。 |
 
-Windows验收包：[issue-hub-0.3.0-windows-1793779429144.zip](../artifacts/final/issue-hub-0.3.0-windows-1793779429144.zip)。SHA256为 `e0d5265b5fdc90fe39b4daeb241ccbb73475570703f4eb68cda1e77731728f1a`。包的review源用于发布前转交验收，没有修改正式YG源，也没有包含个人凭据、缓存或聊天正文。
+Windows验收包：[issue-hub-0.3.0-windows-1793779429144.zip](https://github.com/phoben/agent-skills/blob/fe7ed4c9e4c0f568c18b2b6ede0023b46aca9094/.trellis/tasks/11-04-issue-hub-product/artifacts/final/issue-hub-0.3.0-windows-1793779429144.zip)。SHA256为 `e0d5265b5fdc90fe39b4daeb241ccbb73475570703f4eb68cda1e77731728f1a`。包的review源用于发布前转交验收，没有修改正式YG源，也没有包含个人凭据、缓存或聊天正文。
 
 ## 保留的验收边界
 

@@ -1,3 +1,5 @@
+> 历史验收产物与临时快照保存在 [固定历史版本](https://github.com/phoben/agent-skills/tree/fe7ed4c9e4c0f568c18b2b6ede0023b46aca9094/.trellis/tasks/11-04-issue-hub-product)。
+
 # 创建任务阻断修复：0.3.2
 
 2026-11-04，用户反馈0.3.0点击创建任务没有打开聊天，同时出现项目核对和离线两条提示。本轮已完成代码修复、独立检查、构建和本机安装，没有写GitHub、打开/发送聊天或提交推送。
