@@ -1,4 +1,4 @@
 interface:
   display_name: "RuoYi Deploy"
-  short_description: "按不同 RuoYi 项目的实际技术栈搭建、检查修复及执行分阶段部署"
+  short_description: "搭建和检查 RuoYi 分阶段部署，处理紧急修复、版本回退与业务验收"
   default_prompt: "使用 $ruoyi-deploy 检查当前项目的部署配置，并指出仍待验证的发布条件。"

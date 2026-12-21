@@ -14,7 +14,7 @@
 | [`issue-triage`](./plugins/yg-toolkit/skills/issue-triage/SKILL.md) | 从编号或链接开始查证、核任务阶段、按授权同步标签并推荐真实 workflow |
 | [`enterprise-ui-design`](./plugins/yg-toolkit/skills/enterprise-ui-design/SKILL.md) | 继承现有企业系统规范，设计高密度页面与复杂交互，并通过原型和独立审查验证 |
 | [`edgeone-app-builder`](./plugins/yg-toolkit/skills/edgeone-app-builder/SKILL.md) | 新建或更新 EdgeOne 应用；沿用现有项目的技术栈与界面体系，并验证部署路径和交付成品 |
-| [`ruoyi-deploy`](./plugins/yg-toolkit/skills/ruoyi-deploy/SKILL.md) | 按 RuoYi 系列项目的实际技术栈搭建、检查修复和执行分阶段部署 |
+| [`ruoyi-deploy`](./plugins/yg-toolkit/skills/ruoyi-deploy/SKILL.md) | 搭建、检查和执行 RuoYi 分阶段部署，处理故障降级、版本回退和紧急补丁发布 |
 | [`datapull`](./plugins/yg-toolkit/skills/datapull/SKILL.md) | 通过 DataPull CLI 安全导出 MySQL、PostgreSQL 或 SQL Server 的 DDL，处理环境、对象范围、证书异常与结果验收 |
 | [`version-release`](./plugins/yg-toolkit/skills/version-release/SKILL.md) | 检查工作区并完成提交、推送、发布、故障恢复和公开安装验证 |
 
